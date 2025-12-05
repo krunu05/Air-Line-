@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Our Aircraft </title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <link rel="stylesheet" href="css/our.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="head">
+
+    <h1> <span class="air"> AIR</span> LINES
+        <br> international travel
+    </h1>
+
+    <div class="icon">
+        <p><span class="fa fa-home"></span></p>
+        <p><span class="fa fa-envelope"></span></p>
+        <p><span class="fa fa-search"></span></p>
+    </div>
+
+    <!-- Hamburger Button -->
+    <div class="menu-btn" id="menu-btn">
+        <i class="fa fa-bars"></i>
+    </div>
+
+    <div class="btn" id="nav-links">
+        <ul class="list">
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="our.html">OUR AIRCRAFT</a></li>
+            <li><a href="safety.html">SAFETY</a></li>
+            <li><a href="charters.html">CHARTERS</a></li>
+            <li><a href="contact.html">CONTACTS</a></li>
+        </ul>
+    </div>
+
+</nav>
+
+<header>
+  <h1><i class="fas fa-plane-departure"></i> Our Aircraft</h1>
+  <p>Discover our modern aircrafts</p>
+</header>
+
+<section class="container">
+  <h2>Meet Our Fleet</h2>
+
+  <div class="aircraft-grid">
+
+    <!-- Original Cards (Expanded) -->
+    <div class="aircraft-card">
+      <div class="aircraft-card-content">
+        <h3><a href="#">Airbus A320</a></h3>
+        <p>
+          The Airbus A320 is a short to medium-haul aircraft designed for maximum comfort 
+          and efficiency. With its advanced fly-by-wire controls, low fuel burn, and 
+          spacious cabin layout, this aircraft ensures a smooth travel experience on 
+          domestic and regional routes.
+        </p>
+      </div>
+    </div>
+
+    <div class="aircraft-card">
+      <div class="aircraft-card-content">
+        <h3><a href="#">Boeing 787 Dreamliner</a></h3>
+        <p>
+          The Boeing 787 Dreamliner is known for its exceptional long-range performance, 
+          ultra-quiet cabin, larger electrochromic windows, and better air quality. 
+          It is designed for long international flights while offering 
+          unmatched passenger comfort.
+        </p>
+      </div>
+    </div>
+
+    <div class="aircraft-card">
+      <div class="aircraft-card-content">
+        <h3><a href="#">ATR 72</a></h3>
+        <p>
+          The ATR 72 is the ideal turboprop aircraft for short-haul routes, 
+          offering excellent fuel efficiency, reliable performance, and 
+          smooth operations even on short runways and remote regional destinations.
+        </p>
+      </div>
+    </div>
+
+    <!-- New Cards (Expanded Long Content) -->
+    <div class="aircraft-card">
+      <div class="aircraft-card-content">
+        <h3><a href="#">Airbus A380</a></h3>
+        <p>
+          The world’s largest passenger aircraft, the Airbus A380 features 
+          a double-deck cabin, premium comforts, quiet engines, and space for 
+          over 800 passengers. It is a symbol of luxury flying and is perfect 
+          for high-capacity international routes.
+        </p>
+      </div>
+    </div>
+
+    <div class="aircraft-card">
+      <div class="aircraft-card-content">
+        <h3><a href="#">Boeing 747</a></h3>
+        <p>
+          Known as the “Queen of the Skies,” the Boeing 747 is an iconic 
+          long-range aircraft with a distinctive hump-shaped upper deck. 
+          It is designed for global travel and has been a favorite for 
+          long-haul passengers for decades.
+        </p>
+      </div>
+    </div>
+
+    <div class="aircraft-card">
+      <div class="aircraft-card-content">
+        <h3><a href="#">Cessna 208 Caravan</a></h3>
+        <p>
+          The Cessna 208 Caravan is a light utility aircraft widely used for 
+          private flights, VIP charter services, and short-distance routes. 
+          Its stability, affordability, and versatility make it a top choice 
+          for adventure and luxury travelers alike.
+        </p>
+      </div>
+    </div>
+
+    <!-- Extra New Long Content Aircrafts -->
+    <div class="aircraft-card">
+      <div class="aircraft-card-content">
+        <h3><a href="#">Airbus A350 XWB</a></h3>
+        <p>
+          The Airbus A350 XWB features an advanced carbon-fiber body, 
+          next-generation Rolls-Royce engines, reduced cabin noise, and 
+          one of the best pressurization systems in the world. 
+          It is designed for ultra-long-distance routes with maximum comfort.
+        </p>
+      </div>
+    </div>
+
+    <div class="aircraft-card">
+      <div class="aircraft-card-content">
+        <h3><a href="#">Boeing 737 MAX</a></h3>
+        <p>
+          The Boeing 737 MAX offers improved aerodynamics, reduced emissions, 
+          and modern interiors. Ideal for medium-haul routes, it delivers 
+          a cost-efficient and comfortable travel experience.
+        </p>
+      </div>
+    </div>
+
+    <div class="aircraft-card">
+      <div class="aircraft-card-content">
+        <h3><a href="#">Embraer E195-E2</a></h3>
+        <p>
+          The Embraer E195-E2 is a fuel-efficient regional jet known 
+          for its quiet cabin and advanced flight systems. 
+          It provides a premium experience while maintaining 
+          low operational costs for airline services.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<footer>
+  &copy; 2025 Airlines India. All rights reserved.
+</footer>
+
+<script>
+  const menuBtn = document.getElementById("menu-btn");
+  const navLinks = document.getElementById("nav-links");
+
+  menuBtn.onclick = () => {
+    navLinks.classList.toggle("active");
+  };
+</script>
+
+</body>
+</html>

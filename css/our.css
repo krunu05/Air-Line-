@@ -1,0 +1,193 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f4f9fc;
+  color: #333;
+}
+
+/* NAVBAR */
+#head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: #151515;
+  color: white;
+  flex-wrap: wrap;
+  position: relative;
+}
+
+.air {
+  font-size: 24px;
+  color: #00a0df;
+}
+
+#head h1 {
+  font-size: 24px;
+  font-weight: 600;
+  padding-left: 20px;
+  line-height: 1.2;
+}
+
+/* Icons */
+.icon {
+  display: flex;
+  gap: 30px;
+}
+
+.icon p {
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* Menu Button (Hamburger) */
+.menu-btn {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* Navigation */
+.btn {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.btn .list {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.btn .list li a {
+  text-decoration: none;
+  color: #ccc;
+  font-weight: bold;
+  padding: 5px 10px;
+}
+
+/* HEADER */
+header {
+  background: linear-gradient(to right, #0a2740, #2d6ca7);
+  padding: 40px 20px;
+  text-align: center;
+  color: #fff;
+}
+
+header h1 {
+  font-size: 36px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 50px auto;
+  padding: 0 20px;
+}
+
+.container h2 {
+  text-align: center;
+  color: #0a2740;
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.aircraft-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.aircraft-card-content a 
+{
+  list-style-type: none;
+  text-decoration: none;
+  font-size: 20px;
+  color: #00a0df;
+}
+.aircraft-card-content h3
+{
+  padding: 10px;
+  text-align: center;
+}
+.aircraft-card-content p
+{
+  text-align: justify;
+  text-indent: 40px;
+  font-size: 16px;
+}
+.aircraft-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.aircraft-card:hover {
+  transform: translateY(-5px);
+}
+
+footer {
+  background: #0a2740;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  margin-top: 80px;
+}
+
+/* --------------------------- */
+/*       RESPONSIVE CSS        */
+/* --------------------------- */
+
+@media (max-width: 900px) {
+  .btn .list {
+    gap: 15px;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .menu-btn {
+    display: block;
+  }
+
+  #nav-links {
+    display: none;
+    width: 100%;
+    background: #1e1e1e;
+    padding: 20px 0;
+  }
+
+  #nav-links.active {
+    display: block;
+  }
+
+  .btn .list {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+
+  #head {
+    text-align: center;
+  }
+
+  .icon {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  header h1 {
+    font-size: 28px;
+  }
+  .container h2 {
+    font-size: 26px;
+  }
+}

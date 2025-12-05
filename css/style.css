@@ -1,0 +1,444 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 17px;
+}
+
+ 
+#head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 20px;
+  background-color: #151515;
+  color: white;
+  flex-wrap: wrap;
+}
+.air 
+{
+   font-size: 24px;
+  color: #00a0df
+}
+#head h1 {
+  font-size: 24px;
+  margin: 0;
+  font-weight: 600;
+  line-height: 1.2;
+  padding-left: 60px;
+  padding-top: 5px;
+}
+
+#head  a {
+  list-style-type: none;
+  text-decoration: none;
+  color: white;
+}
+#head h1:hover{
+  color: aqua;
+}
+
+
+.icon {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 10px;
+  justify-content: flex-end;
+}
+.icon p:hover{
+  color: #d2a309;
+  border-bottom: 3px solid greenyellow;
+}
+
+
+.icon p {
+  font-size: 16px;
+  color:white;
+}
+.btn1,.btn2,.btn3
+{
+  padding: 10px;
+}
+.all input 
+{
+  padding: 5px 10px;
+  border-radius: 12px;
+}
+
+.btn {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.btn .list {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  padding: 0;
+  margin: 0;
+}
+
+.btn .list li a {
+  text-decoration: none;
+  color: #ccc;
+  font-weight: bold;
+  font-size: 14px;
+  padding: 5px 10px;
+  border-bottom: 2px solid transparent;
+}
+
+.btn .list li a:hover {
+  color: #d2a309;
+  border-color: #00a0df;
+}
+.div1{
+    background: url("/images/cover-image.jpg") no-repeat;
+    background-position: center;
+    background-size: cover;
+    /* background-attachment: fixed; */
+    height: auto;
+    padding: 50px ;
+
+
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0px 24px;
+}
+
+.div1 p b{
+    font-size: 36px;
+   
+    display: inline-block;
+    color: white;
+    
+}
+.div1 p i{
+    padding-left: 50px;
+    font-size: 36px;
+    color: white;
+
+}
+.section1 .div2{
+    color: white;
+    padding-top: 150px;
+}
+
+footer{
+ 
+  
+  
+  padding: 20px;
+  background-color: #151515;
+  color: white;
+ 
+  max-width: 100%;
+  text-align: center;
+}
+.div3{
+  width: 400px;
+  height: auto;
+  background-color: #ccc;
+ 
+}
+.div3 legend{
+  border: 2px solid black;
+  color: white;
+  background-color: black;
+  font-size: 18px;
+  width: 220px;
+ 
+}
+.div3 fieldset{
+  border: none;
+ 
+}
+.all{
+  padding-left: 83px;
+}
+.div3 .all h2 b{
+  padding-left: 50px;
+  
+}
+.div3 .all button{
+  margin-left: 20px;
+  background-color: #00a0df;
+  width: 40px;
+  height: 30px;
+  border-radius: 6px;
+}
+.div3 .all .p1{
+  color: #00a0df;
+  margin-top: 10px;
+}
+.div3 .all hr{
+  
+  width: 200px;
+}
+
+ .cointainer2 {
+  display: flex;
+  gap: 100px;
+  /* padding: 20px; */
+
+}
+.section3{
+    width: 70%;
+}
+.div5 h2{
+  margin: 10px 0px 10px 0px ;
+}
+.div5 .p2{
+  color: #00a0df;
+  
+}
+.div6 ul li{
+   margin: 20px 0px 10px 0px ;
+   font-weight: 900;
+}
+.div6 ul .btn1{
+  background-color: #151515;
+  color: white;
+  font-size: 20px;
+  margin-left: 500px;
+  border-radius: 5px;
+}
+.div6 ul .btn2{
+  background-color: #00a0df;
+  color: white;
+  font-size: 20px;
+  /* margin-left: 200px; */
+  border-radius: 5px;
+}
+.div6 ul span{
+  margin-left: 429px;
+}
+.div6 ul .btn3{
+  font-size: 20px;
+  border-radius: 5px;
+  background-color: #151515;
+  color: white;
+}
+
+.div7{
+  display: flex;
+  margin: 40px 0px 10px 0px  ;
+  justify-items: flex-start;
+}
+.div9{
+  margin-left: 200px;
+  background-color: #00a0df;
+  padding: 20px;
+  border-radius: 5px;
+}
+.div9 .p6{
+  margin-left: 40px;
+}
+
+
+
+/* ============================================
+   1200px ↓  (Large screens → Tablets)
+============================================ */
+@media (max-width:1200px) {
+  .cointainer2 {
+    gap: 40px;
+  }
+}
+
+
+/* ============================================
+   992px ↓  (Tablets)
+============================================ */
+@media (max-width:992px) {
+
+  /* HEADER */
+  #head {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 15px;
+  }
+
+  #head h1 {
+    padding-left: 0;
+  }
+
+  .btn {
+    justify-content: center;
+  }
+
+  .icon {
+    justify-content: center;
+  }
+
+  /* MAIN FLEX CONTAINER */
+  .cointainer2 {
+    flex-direction: column;
+    gap: 50px;
+  }
+
+  .section3 {
+    width: 100%;
+  }
+
+  /* DIV3 FORM FIX */
+  .div3 {
+    width: 100% !important;
+    max-width: 450px;
+    margin: 0 auto;
+  }
+
+  .all {
+    padding-left: 20px;
+  }
+
+  /* RIGHT SIDE BUTTONS FIX */
+  .div6 ul .btn1,
+  .div6 ul .btn3 {
+    margin-left: 0 !important;
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .div6 ul span {
+    margin-left: 0;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .btn2,
+  .btn3 {
+    width: 48%;
+  }
+
+  /* CLIENT + FOOTER BLOCK FIX */
+  .div7 {
+    flex-direction: column;
+  }
+
+  .div9 {
+    margin-left: 0;
+    margin-top: 20px;
+  }
+}
+
+
+/* ============================================
+   768px ↓  (Large Phones)
+============================================ */
+@media (max-width:768px) {
+
+  #head h1 {
+    font-size: 20px;
+  }
+
+  .btn .list {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .div1 p b,
+  .div1 p i {
+    font-size: 28px;
+    text-align: center;
+    padding-left: 0;
+    display: block;
+  }
+
+  .div1 .div2 {
+    padding-top: 80px;
+  }
+
+  .div3 {
+    max-width: 100%;
+    padding: 10px;
+  }
+
+  .all input,
+  .all button {
+    width: 100% !important;
+    margin-left: 0 !important;
+  }
+
+  .all button {
+    margin-top: 10px;
+    height: 40px;
+  }
+
+  .div6 ul li {
+    font-size: 16px;
+  }
+
+  .btn2,
+  .btn3 {
+    width: 100%;
+  }
+
+  .div7 {
+    flex-direction: column;
+  }
+}
+
+
+/* ============================================
+   480px ↓  (Mobile Phones)
+============================================ */
+@media (max-width:480px) {
+
+  body {
+    font-size: 14px;
+  }
+
+  #head h1 {
+    font-size: 18px;
+  }
+
+  .icon {
+    gap: 15px;
+  }
+
+  .div1 {
+    padding: 30px 15px;
+  }
+
+  .div1 p b,
+  .div1 p i {
+    font-size: 22px;
+  }
+
+  .all {
+    padding-left: 0;
+  }
+
+  .all input,
+  .all select,
+  .all textarea {
+    width: 90% !important;
+    font-size: 14px;
+    padding: 8px;
+  }
+
+  .div3 legend {
+    width: auto;
+    font-size: 16px;
+  }
+
+  .btn2,
+  .btn3,
+  .btn1 {
+    width: 100% !important;
+  }
+
+  .div9 {
+    padding: 15px;
+  }
+
+  footer {
+    font-size: 13px;
+  }
+}
